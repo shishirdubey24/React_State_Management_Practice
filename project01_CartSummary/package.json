@@ -1,0 +1,11 @@
+{
+  "name": "project01-cart-summary",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --bypass-lock",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}
